@@ -1,1 +1,0 @@
-Systematic Mapping Study on Code Smell Co-occurrences
