@@ -13,4 +13,5 @@ We investigated the following research questions:
 The artifacts for our study can be found in the links below:
 
 [Systematic Mapping Notes Group by RQ Then Study.docx](https://github.com/smilevo/smells-co-occurrences-slm/blob/main/submission/Systematic%20Mapping%20Notes%20Group%20by%20RQ%20Then%20Study.docx)  
-[Systematic Mapping Data.xlsx](https://github.com/smilevo/smells-co-occurrences-slm/blob/main/submission/Systematic%20Mapping%20Data.xlsx)
+[Systematic Mapping Data.xlsx](https://github.com/smilevo/smells-co-occurrences-slm/blob/main/submission/Systematic%20Mapping%20Data.xlsx)  
+**NOTE:** due to these artifacts being created in Google Drive, and the spreadsheet file containing formulas that both do not exist and are not formatted properly for Microsoft, they must be uploaded to a folder in Google Drive to avoid errors with formulas.
