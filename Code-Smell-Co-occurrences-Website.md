@@ -9,3 +9,8 @@ We investigated the following research questions:
 **RQ3)** What are the tools used to identify code smells?  
 **RQ4)** What are the algorithms and techniques used to identify code smells?  
 **RQ5)** What is the comparison between the results from different studies?  
+
+The artifacts for our study can be found in the links below:
+
+[Systematic Mapping Notes Group by RQ Then Study.docx](https://github.com/smilevo/smells-co-occurrences-slm/blob/main/submission/Systematic%20Mapping%20Notes%20Group%20by%20RQ%20Then%20Study.docx)  
+[Systematic Mapping Data.xlsx](https://github.com/smilevo/smells-co-occurrences-slm/blob/main/submission/Systematic%20Mapping%20Data.xlsx)
